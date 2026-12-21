@@ -45,4 +45,5 @@ public class BoardGame extends View {
             dy = -dy;
         }
     }
+
 }
